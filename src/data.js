@@ -1,0 +1,187 @@
+export const contactEmail = 'srijasaravanan0704@gmail.com';
+
+export const socialLinks = [
+  { label: 'GitHub', href: 'https://github.com/tamilsri0507-ship-it' },
+  { label: 'LinkedIn', href: 'https://www.linkedin.com/in/srija-saravanan' },
+];
+
+export const focusAreas = [
+  {
+    title: 'Artificial Intelligence fundamentals',
+    description: 'Learning core artificial intelligence concepts',
+    icon: 'BrainCircuit',
+    tone: 'rose',
+  },
+  {
+    title: 'Data Science concepts',
+    description: 'Exploring data science and working with data',
+    icon: 'BarChart3',
+    tone: 'blue',
+  },
+  {
+    title: 'Python basics',
+    description: 'Building foundational Python programming skills',
+    icon: 'Code2',
+    tone: 'mint',
+  },
+  {
+    title: 'Database Management Systems',
+    description: 'Studying database management concepts',
+    icon: 'Workflow',
+    tone: 'blue',
+  },
+  {
+    title: 'Data Structures & Algorithms',
+    description: 'Learning data structures and algorithmic thinking',
+    icon: 'Code2',
+    tone: 'rose',
+  },
+  {
+    title: 'Problem solving & critical thinking',
+    description: 'Practicing structured problem solving',
+    icon: 'Workflow',
+    tone: 'mint',
+  },
+];
+
+export const projects = [
+  {
+    name: 'Crypto Tracker',
+    category: 'Month 1',
+    type: 'Mini Project 1',
+    description: 'A live cryptocurrency tracking project.',
+    url: 'https://crypto-wesx.onrender.com',
+    image: '/projects/crypto-tracker.png',
+  },
+  {
+    name: 'Movie Rating Tracker',
+    category: 'Month 1',
+    type: 'Mini Project 2',
+    description: 'A live movie rating tracking project.',
+    url: 'https://movie-rating1.onrender.com',
+    image: '/projects/movie-rating-tracker.png',
+  },
+  {
+    name: 'Product Sentiment Analyzer',
+    category: 'Month 1',
+    type: 'Major Project',
+    description: 'A live project focused on product sentiment analysis.',
+    url: 'https://product-sentiment-analyzer-s29j.onrender.com',
+    image: '/projects/product-sentiment-analyzer.png',
+  },
+  {
+    name: 'PhishShift',
+    category: 'Month 2',
+    type: 'Mini Project 1',
+    description: 'A live project exploring phishing-related workflows.',
+    url: 'https://phishshift-backend.onrender.com',
+    image: '/projects/phishshift.png',
+  },
+  {
+    name: 'Email Spam Classifier',
+    category: 'Month 2',
+    type: 'Mini Project 2',
+    description: 'A live email spam classification project.',
+    url: 'https://email-spam-classifier-month-2.onrender.com',
+    image: '/projects/email-spam-classifier.png',
+  },
+  {
+    name: 'OptiMach AI',
+    category: 'Month 2',
+    type: 'Major Project',
+    description: 'A live AI project.',
+    url: 'https://optimach-ai-xxhn.onrender.com',
+    image: '/projects/optimach-ai.png',
+  },
+  {
+    name: 'VolunteerConnect',
+    category: 'Additional Projects',
+    type: 'Project',
+    description: 'A live volunteer connection project.',
+    url: 'https://volunteerconnect-32z3.onrender.com',
+    image: '/projects/volunteerconnect.png',
+  },
+  {
+    name: 'EventSync',
+    category: 'Additional Projects',
+    type: 'Project',
+    description: 'A live event synchronization project.',
+    url: 'https://eventsync-a43w.onrender.com',
+    image: '/projects/eventsync.png',
+  },
+];
+
+export const certificates = [
+  {
+    name: 'Problem Solving (Intermediate)',
+    issuer: 'HackerRank',
+    kind: 'Skill Certification',
+    date: '01 Apr 2026',
+    image: '/certificates/problem-solving-intermediate.png',
+    description: 'HackerRank Problem Solving skill certification.',
+  },
+  {
+    name: 'Problem Solving (Basic)',
+    issuer: 'HackerRank',
+    kind: 'Skill Certification',
+    date: '12 Jun 2026',
+    image: '/certificates/problem-solving-basic.png',
+    description: 'HackerRank Problem Solving skill certification.',
+  },
+  {
+    name: 'Advanced Full Stack Development Program',
+    issuer: 'V2X Academy',
+    kind: 'Program Completion',
+    date: '2026',
+    image: '/certificates/v2x-advanced-full-stack.jpg',
+    description: 'Completed the program and its assigned project.',
+  },
+  {
+    name: 'Generative AI, Prompt Engineering & Machine Learning Workshop',
+    issuer: 'Jayalakshmi Institute of Technology',
+    kind: 'Certificate of Appreciation',
+    date: '02–03 Sep 2026',
+    image: '/certificates/jit-generative-ai-workshop.jpg',
+    description: 'Participation in a two-day state-level workshop.',
+  },
+  {
+    name: 'Python Project Internship Offer',
+    issuer: 'Cybernaut EdTech Private Limited',
+    kind: 'Internship Offer Letter',
+    date: '02 Sep 2026 · scheduled through 02 Dec 2026',
+    image: '/certificates/cybernaut-python-internship-offer.jpg',
+    description: 'Offer letter for a Python Project Intern role; this is not a completion certificate.',
+  },
+  {
+    name: 'Tech Trio Course on Python',
+    issuer: 'Cybernaut EdTech Private Limited',
+    kind: 'Course Completion',
+    date: '13 Jun 2026 · 97% assessment score',
+    image: '/certificates/cybernaut-python-course.jpg',
+    description: 'Cybernaut Tech Trio Course on Python completion certificate.',
+  },
+  {
+    name: 'Tech Trio Course on Java',
+    issuer: 'Cybernaut EdTech Private Limited',
+    kind: 'Course Completion',
+    date: '05 May 2026 · 92% assessment score',
+    image: '/certificates/cybernaut-java-course.jpg',
+    description: 'Cybernaut Tech Trio Course on Java completion certificate.',
+  },
+  {
+    name: 'Tech Trio Course on C++',
+    issuer: 'Cybernaut EdTech Private Limited',
+    kind: 'Course Completion',
+    date: '30 Mar 2026 · 92% assessment score',
+    image: '/certificates/cybernaut-cpp-course.jpg',
+    description: 'Cybernaut Tech Trio Course on C++ completion certificate.',
+  },
+  {
+    name: 'The Internet of Things - Hackathon',
+    issuer: 'MBK Technology',
+    kind: 'Certificate of Completion',
+    date: '2026',
+    image: '/certificates/mbk-iot-hackathon.jpg',
+    description: 'Completion certificate for an Internet of Things hackathon.',
+  },
+];

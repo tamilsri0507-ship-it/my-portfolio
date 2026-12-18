@@ -1,0 +1,26 @@
+SRIJA SARAVANAN
+Web Developer | AI & ML Enthusiast
+Dharmapuri, Tamil Nadu
+
+PROFILE
+Web developer and Artificial Intelligence and Data Science student.
+
+EDUCATION
+B.Tech Artificial Intelligence and Data Science
+Jayalakshmi Institute of Technology
+
+SELECTED PROJECTS
+Crypto Tracker — https://crypto-wesx.onrender.com
+Movie Rating Tracker — https://movie-rating1.onrender.com
+Product Sentiment Analyzer — https://product-sentiment-analyzer-s29j.onrender.com
+PhishShift — https://phishshift-backend.onrender.com
+Email Spam Classifier — https://email-spam-classifier-month-2.onrender.com
+OptiMach AI — https://optimach-ai-xxhn.onrender.com
+VolunteerConnect — https://volunteerconnect-32z3.onrender.com
+EventSync — https://eventsync-a43w.onrender.com
+
+CONTACT
+Replace this section with a verified email address, phone number, and profile links.
+
+EXPERIENCE, SKILLS & CERTIFICATES
+Add verified experience, skills, training, certificates, and achievements here.
